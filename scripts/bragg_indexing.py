@@ -22,4 +22,4 @@ def d_hex(h, k, l):
 print(f"{'2theta':>7} {'d_obs':>7} {'hkl':>9} {'d_calc':>7} {'diff':>7}")
 for tt, (h, k, l) in peaks:
     d_obs, d_calc = d_bragg(tt), d_hex(h, k, l)
-    print(f"{tt:7.2f} {d_obs:7.3f} ({h}{k}{l}):>9 {d_calc:7.3f} {d_obs - d_calc:7.3f}")
+    print(f"{tt:7.2f} {d_obs:7.3f} {f'({h}{k}{l})':>9} {d_calc:7.3f} {d_obs - d_calc:7.3f}")

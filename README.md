@@ -1,9 +1,10 @@
-Barium Hexaferrite (BaFe₁₂O₁₉): Solid-State Synthesis and XRD Analysis
 # Barium Hexaferrite (BaFe₁₂O₁₉): Solid-State Synthesis and XRD Analysis
 
 Lab report on the preparation of M-type barium hexaferrite (BaM) by the
 solid-state reaction method and its structural characterization by
 X-ray diffraction.
+
+The full report is in [`Ferrites.pdf`](Ferrites.pdf).
 
 ## Background
 
@@ -56,10 +57,8 @@ python scripts/bragg_indexing.py
 
 ```
 ├── README.md
-├── report/Ferrites.pdf
-├── data/xrd_peaks.csv
+├── Ferrites.pdf
 ├── scripts/bragg_indexing.py
-├── images/          # structure figure, XRD pattern
 └── LICENSE
 ```
 
